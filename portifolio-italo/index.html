@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ítalo Silva — Desenvolvedor Front-End</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="statusbar">
+    <div class="seg"><span class="dot"></span> <span data-i18n="status.available">disponível para oportunidades</span></div>
+    <div class="lang-switch">
+      <button id="btn-pt" class="lang-btn active" data-lang="pt">PT</button>
+      <span class="lang-sep">/</span>
+      <button id="btn-en" class="lang-btn" data-lang="en">EN</button>
+    </div>
+  </div>
+
+  <section class="hero">
+    <div class="glow"></div>
+    <img class="hero-photo" src="assets/img/italo-silva.png" alt="Ítalo Silva">
+    <div class="eyebrow" data-i18n="hero.eyebrow">Portfólio</div>
+    <h1 data-i18n="hero.title">Ítalo Silva<br><span class="accent">Front-End Developer.</span></h1>
+    <div class="role">JavaScript · React · React Native · SQL<span class="cursor"></span></div>
+    <p class="lede" data-i18n="hero.lede">Desenvolvedor front-end júnior de Manaus (AM), formado pela ESBAM. Gosto de identificar processos manuais e repetitivos no dia a dia e transformá-los em ferramentas simples que economizam tempo de quem trabalha com eles.</p>
+    <div class="meta-row">
+      <span class="chip live" data-i18n="hero.chip1">buscando primeira oportunidade</span>
+      <span class="chip" data-i18n="hero.chip2">presencial</span>
+      <span class="chip" data-i18n="hero.chip3">híbrido</span>
+      <span class="chip" data-i18n="hero.chip4">remoto</span>
+    </div>
+    <div class="cta">
+      <a class="btn btn-primary" href="#projetos" data-i18n="hero.cta1">Ver projetos</a>
+      <a class="btn btn-ghost" href="https://github.com/Italoo23" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn btn-ghost" href="#contato" data-i18n="hero.cta2">Contato</a>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="eyebrow" data-i18n="about.eyebrow">Sobre</div>
+    <div class="about-grid">
+      <div>
+        <h2 data-i18n="about.title">Quem escreveu esse código</h2>
+        <p data-i18n="about.p1">Sou <strong>desenvolvedor front-end</strong>, com foco em <strong>React</strong> e interfaces que resolvem problemas reais — não só bonitas, mas úteis. Formado em Análise e Desenvolvimento de Sistemas pela ESBAM, venho construindo uma base sólida em JavaScript, React e SQL.</p>
+        <p data-i18n="about.p2">Atuo como <strong>instrutor na Microlins</strong>, e é de lá que tiro boa parte da minha motivação pra programar: no dia a dia, identifico processos manuais e repetitivos — como o acompanhamento de alunos — e desenvolvo ferramentas próprias para automatizá-los, unindo experiência prática de sala de aula com desenvolvimento de software.</p>
+        <p data-i18n="about.p3">Estou <strong>em busca da minha primeira oportunidade</strong> como dev front-end, aberto a vagas remotas, híbridas ou presenciais.</p>
+      </div>
+      <ul class="fact-list">
+        <li><span data-i18n="about.fact1k">Localização</span><span>Manaus, Amazonas</span></li>
+        <li><span data-i18n="about.fact2k">Formação</span><span>ESBAM</span></li>
+        <li><span data-i18n="about.fact3k">Experiência</span><span data-i18n="about.fact3v">Instrutor · Microlins</span></li>
+        <li><span data-i18n="about.fact4k">Foco</span><span data-i18n="about.fact4v">Front-End / React</span></li>
+        <li><span data-i18n="about.fact5k">Modalidade</span><span data-i18n="about.fact5v">Remoto · Híbrido · Presencial</span></li>
+        <li><span data-i18n="about.fact6k">Status</span><span data-i18n="about.fact6v">Aberto a propostas</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="eyebrow" data-i18n="skills.eyebrow">Stack</div>
+    <h2 data-i18n="skills.title">Tecnologias que uso</h2>
+    <div class="skills-wrap">
+      <p class="skills-note" data-i18n="skills.note">Base sólida em front-end, com primeiros passos em persistência e banco de dados.</p>
+      <div class="skill-grid">
+        <div class="skill">JavaScript<div class="level"><i style="width:80%"></i></div></div>
+        <div class="skill">React<div class="level"><i style="width:78%"></i></div></div>
+        <div class="skill">React Native<div class="level"><i style="width:60%"></i></div></div>
+        <div class="skill">HTML5<div class="level"><i style="width:88%"></i></div></div>
+        <div class="skill">CSS3<div class="level"><i style="width:82%"></i></div></div>
+        <div class="skill">SQL<div class="level"><i style="width:55%"></i></div></div>
+        <div class="skill">Vite<div class="level"><i style="width:70%"></i></div></div>
+        <div class="skill">Git / GitHub<div class="level"><i style="width:68%"></i></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experiencia">
+    <div class="eyebrow" data-i18n="exp.eyebrow">Experiência</div>
+    <h2 data-i18n="exp.title">Onde atuo</h2>
+    <div class="project">
+      <div class="project-head">
+        <h3 data-i18n="exp.role">Instrutor</h3>
+        <span class="badge" data-i18n="exp.badge">atual</span>
+      </div>
+      <div class="project-body">
+        <p><strong>Microlins</strong> — Manaus, AM</p>
+        <p data-i18n="exp.desc">Atuo dando aulas e acompanhando o progresso dos alunos no dia a dia. É a partir dessa vivência que identifico gargalos operacionais — como o controle manual de frequência e desempenho — e desenvolvo, por conta própria, ferramentas para automatizar esses processos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projetos">
+    <div class="eyebrow" data-i18n="proj.eyebrow">Projetos</div>
+    <h2 data-i18n="proj.title">O que já construí</h2>
+
+    <div class="project">
+      <div class="project-head">
+        <h3 data-i18n="proj1.title">Sistema de Acompanhamento de Alunos</h3>
+        <span class="badge wip" data-i18n="badge.wip">em desenvolvimento</span>
+      </div>
+      <img class="project-shot" src="assets/img/sistema-acompanhamento-screenshot.png" alt="Tela do Sistema de Acompanhamento de Alunos">
+      <div class="project-body">
+        <p data-i18n="proj1.desc">Ferramenta para instrutores acompanharem, automaticamente, se cada aluno está adiantado, atrasado ou em dia com as aulas — a partir de dados como parcelas pagas, módulos concluídos e aulas realizadas. Elimina o cálculo manual e reduz a margem de erro no acompanhamento pedagógico.</p>
+        <div class="stack-row">
+          <span class="tag">React</span>
+          <span class="tag">Vite</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">HTML/CSS</span>
+        </div>
+        <ul class="feature-list">
+          <li data-i18n="proj1.f1">Cálculo automático de saldo de aulas</li>
+          <li data-i18n="proj1.f2">Histórico com busca e recálculo de registros</li>
+          <li class="wip" data-i18n="proj1.f3">Refinamento de UI/UX</li>
+          <li class="wip" data-i18n="proj1.f4">Persistência em banco de dados</li>
+          <li class="wip" data-i18n="proj1.f5">Autenticação de usuários</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/Italoo23/Sistema-Acomapanhamento-de-Alunos" target="_blank" rel="noopener" data-i18n="proj.link">Ver repositório ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <h3 data-i18n="proj2.title">Automação de Mensagens de Faltas</h3>
+        <span class="badge wip" data-i18n="badge.wip">em desenvolvimento</span>
+      </div>
+      <div class="project-body">
+        <p data-i18n="proj2.desc">Ferramenta pensada para o dia a dia da sala de aula: identifica automaticamente alunos ausentes e dispara mensagens de alerta, eliminando o controle manual de faltas e agilizando a comunicação entre instrutor e aluno. Desenvolvido em Python — uma forma de expandir meu repertório além do front-end.</p>
+        <div class="stack-row">
+          <span class="tag">Python</span>
+          <span class="tag" data-i18n="tag.automation">Automação</span>
+        </div>
+        <ul class="feature-list">
+          <li data-i18n="proj2.f1">Identificação automática de ausências</li>
+          <li class="wip" data-i18n="proj2.f2">Envio automático de mensagens aos alunos</li>
+          <li class="wip" data-i18n="proj2.f3">Painel de acompanhamento de frequência</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <h3>EcoRecicla</h3>
+        <span class="badge" data-i18n="badge.done">concluído</span>
+      </div>
+      <div class="project-gallery">
+        <img src="assets/img/ecorecicla-dashboard.png" alt="Dashboard do EcoRecicla">
+        <img src="assets/img/ecorecicla-mapa.png" alt="Mapa de pontos de coleta do EcoRecicla">
+      </div>
+      <div class="project-body">
+        <p data-i18n="proj3.desc">Sistema web educativo que promove reciclagem e sustentabilidade por meio de doações de materiais, fóruns de discussão e visualização de pontos de coleta.</p>
+        <div class="stack-row">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Italoo23/EcoRecicla" target="_blank" rel="noopener" data-i18n="proj.link">Ver repositório ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <h3 data-i18n="proj4.title">Landing Page — Léo Santos Forros e Divisórias</h3>
+        <span class="badge" data-i18n="badge.done">concluído</span>
+      </div>
+      <img class="project-shot" src="assets/img/leosantos-screenshot.png" alt="Landing page Léo Santos Forros e Divisórias">
+      <div class="project-body">
+        <p data-i18n="proj4.desc">Landing page comercial para um prestador de serviços de forro e divisórias de gesso em Manaus, com seções de especialidades, galeria de trabalhos realizados, depoimentos, FAQ e formulário de orçamento integrado ao WhatsApp.</p>
+        <div class="stack-row">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Netlify</span>
+        </div>
+        <div class="project-links">
+          <a href="https://leosantosforrosedivisorias.netlify.app" target="_blank" rel="noopener" data-i18n="proj4.link">Ver site ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="contact">
+    <div class="eyebrow" style="justify-content:center;" data-i18n="contact.eyebrow">Contato</div>
+    <h2 data-i18n="contact.title">Vamos conversar?</h2>
+    <p data-i18n="contact.lede">Estou disponível para vagas de front-end júnior, remoto, híbrido ou presencial. Chama nos links abaixo.</p>
+    <div class="contact-links">
+      <a class="btn btn-primary" href="https://github.com/Italoo23" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/ítalo-silva-559ab8307" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn btn-ghost" href="mailto:SEU-EMAIL-AQUI@exemplo.com" data-i18n="contact.email">E-mail (editar)</a>
+    </div>
+  </section>
+
+  <footer data-i18n="footer.text">Ítalo Silva — Desenvolvedor Front-End · Manaus, AM · 2026</footer>
+
+  <script src="js/translations.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
